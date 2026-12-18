@@ -413,3 +413,25 @@ audio:focus-visible {
         animation: none;
     }
 }
+.audio-apoyo,
+.audio-apoyo audio {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.audio-apoyo audio {
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 480px) {
+    .audio-apoyo {
+        padding: 8px;
+        overflow: hidden;
+    }
+
+    .audio-apoyo audio {
+        height: 40px;
+    }
+}

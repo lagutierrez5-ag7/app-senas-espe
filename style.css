@@ -25,9 +25,8 @@ nav a:hover {
     color: #90CDF4;
 }
 
-/* Estilo y contenedor del Banner Principal de Bienvenida */
 .banner-principal {
-    max-width: 450px; 
+    max-width: 450px;
     margin: 20px auto;
     padding: 0 15px;
     text-align: center;
@@ -159,7 +158,6 @@ footer {
     font-size: 0.9rem;
 }
 
-/* Diseño Adaptativo (Responsive para Móviles y PC) */
 @media (max-width: 768px) {
     nav a {
         display: inline-block;
@@ -171,5 +169,247 @@ footer {
     }
     .card {
         padding: 15px;
+    }
+}
+
+.video-presentacion-modulo {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.video-presentacion-modulo video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.acciones-video-pres {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.btn-video-completo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 16px;
+    background-color: #001F3F;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-video-completo:hover {
+    background-color: #0b3563;
+}
+
+.tip-pantalla {
+    font-size: 0.85rem;
+    color: #2D3748;
+}
+
+.transcripcion-video {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background-color: #f0f4f8;
+    border-left: 4px solid #001F3F;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.transcripcion-video summary {
+    cursor: pointer;
+    font-weight: bold;
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    color: #001F3F;
+}
+
+.transcripcion-video ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    line-height: 1.5;
+}
+
+.transcripcion-video li {
+    margin-bottom: 6px;
+}
+
+a:focus-visible,
+summary:focus-visible,
+video:focus-visible,
+audio:focus-visible {
+    outline: 3px solid #2b6cb0;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .video-full-mobile {
+        margin-left: -12px;
+        margin-right: -12px;
+        padding: 0;
+    }
+
+    .btn-video-completo {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* =========================================================
+   ACTIVIDAD 3 (prg3): Animaciones Accesibles en CSS
+   ========================================================= */
+.indicador-animado {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 14px 0;
+    padding: 10px 14px;
+    background-color: #f0f4f8;
+    border-left: 4px solid #001F3F;
+    border-radius: 6px;
+    color: #001F3F;
+    font-size: 0.95rem;
+}
+
+/* Animación 1 (Módulo 1): Pulso suave de zona frontal */
+.anim-zona-frontal {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border: 2px dashed #001F3F;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulsoFrontal 2.2s ease-in-out infinite;
+}
+
+.anim-zona-frontal .punto-mano {
+    width: 12px;
+    height: 12px;
+    background-color: #001F3F;
+    border-radius: 50%;
+}
+
+@keyframes pulsoFrontal {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.12); opacity: 0.72; }
+}
+
+/* Animación 2 (Módulo 2): Ondas de comunicación y audio */
+.anim-ondas {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    height: 28px;
+    min-width: 34px;
+}
+
+.anim-ondas span {
+    display: block;
+    width: 5px;
+    background-color: #001F3F;
+    border-radius: 3px;
+    animation: ondaAudio 1.2s ease-in-out infinite;
+}
+
+.anim-ondas span:nth-child(1) { height: 10px; animation-delay: 0s; }
+.anim-ondas span:nth-child(2) { height: 22px; animation-delay: 0.2s; }
+.anim-ondas span:nth-child(3) { height: 14px; animation-delay: 0.4s; }
+.anim-ondas span:nth-child(4) { height: 26px; animation-delay: 0.1s; }
+
+@keyframes ondaAudio {
+    0%, 100% { transform: scaleY(0.5); }
+    50% { transform: scaleY(1); }
+}
+
+/* Animación 3 (Módulo 3): Atención en expresión facial */
+.anim-enfoque-facial {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border: 2px solid #001F3F;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    animation: enfoqueFacial 2.5s ease-in-out infinite;
+}
+
+@keyframes enfoqueFacial {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(0, 31, 63, 0.35); transform: scale(1); }
+    50% { box-shadow: 0 0 0 7px rgba(0, 31, 63, 0); transform: scale(1.06); }
+}
+
+/* Animación 4 (Módulo 4): Alerta visual de emergencia sin voz */
+.anim-alerta-emergencia {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    border-radius: 50%;
+    background-color: #c53030;
+    animation: pulsoEmergencia 1.6s ease-out infinite;
+}
+
+@keyframes pulsoEmergencia {
+    0% { box-shadow: 0 0 0 0 rgba(197, 48, 48, 0.65); }
+    70% { box-shadow: 0 0 0 10px rgba(197, 48, 48, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(197, 48, 48, 0); }
+}
+
+/* Animación 5 (Módulo 5): Conteo rítmico de cantidades y tiempo */
+.anim-conteo-ritmico {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 38px;
+}
+
+.anim-conteo-ritmico span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #001F3F;
+    animation: saltoConteo 1.5s ease-in-out infinite;
+}
+
+.anim-conteo-ritmico span:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.anim-conteo-ritmico span:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+@keyframes saltoConteo {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.55;
+    }
+    50% {
+        transform: translateY(-6px);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .anim-zona-frontal,
+    .anim-ondas span,
+    .anim-enfoque-facial,
+    .anim-alerta-emergencia,
+    .anim-conteo-ritmico span {
+        animation: none;
     }
 }
